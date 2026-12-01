@@ -1,2 +1,2 @@
 # ing3-tp6
-Pair: Sadaoui-Douaa + Rachatb
+Pair: Sadaoui Douaa + Racha Taharbouchet
